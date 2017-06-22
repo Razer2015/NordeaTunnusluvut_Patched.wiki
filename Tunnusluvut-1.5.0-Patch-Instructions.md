@@ -5,6 +5,8 @@ baksmali & smali<br>
 signapk<br>
 Notepad tai Notepad++ (tai joku muu ohjelma millä voit muokata tekstitiedostoja)<br>
 
+[Download smali/baksmali and signapk](https://github.com/Razer2015/NordeaTunnusluvut_Patched/raw/master/newtools_for_1.5.0.zip)
+
 <h3>Alkuasetelma</h3>
 
 ![root dir](https://i.gyazo.com/dfcfeee906fcf1816af9ea354a35f30d.png)
