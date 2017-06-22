@@ -1,4 +1,10 @@
-<h2>Ohjeet versioon 1.5.0</h2>
+# Ohjeet versioon 1.5.0
+<h2>Tarvittavat työkalut</h2>
+Java 7 (JRE 1.7) tai Java 8 (JRE 1.8)<br>
+baksmali & smali<br>
+signapk<br>
+Notepad tai Notepad++ (tai joku muu ohjelma millä voit muokata tekstitiedostoja)<br>
+
 <h3>Alkuasetelma</h3>
 
 ![root dir](https://i.gyazo.com/dfcfeee906fcf1816af9ea354a35f30d.png)
