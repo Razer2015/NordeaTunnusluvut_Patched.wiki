@@ -67,3 +67,8 @@ Komento: `smali.jar assemble out -o classes.dex`
 <h3>6. Allekirjoitetaan APK uudelleen ja valmista tuli</h3>
 
 ![re-sign](https://i.gyazo.com/a473f5df2823c21fac5142a3373cf3c6.png)
+
+<h1 style="background-color:red">
+HUOM!
+</h1>
+Koska APK -tiedoston allekirjoitus on nyt vaihtunut, et voi asentaa sitä suoraan alkuperäisen päälle ja et voi asentaa tulevia päivityksiä suoraan tämän APK:n päälle. Sinun täytyy poistaa vanha ensin. Muistaakseni tässä menee aktivointi, joten voit kokeilla varmuuskopioida sitä ottamalla kopion kansiosta "data/com.nordea.mobiletoken" ja palauttamalla sen uudelleenasennuksen jälkeen (en tosin tiedä toimiiko vaan kysyykö uudelleenaktivointia).
