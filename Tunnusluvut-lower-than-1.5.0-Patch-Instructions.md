@@ -34,9 +34,7 @@ Korvaa merkkijonolla: const/4 v0, 0x0
 
 <h3>4. Rakennetaan APK uudelleen</h3>
 
-```txt
-apktool.bat b nordea_130_nores -o Nordea_Tunnusluvut_1.3.0_patched.apk
-```
+Komento: `apktool.bat b nordea_130_nores -o Nordea_Tunnusluvut_1.3.0_patched.apk`
 ![alt tag](https://i.gyazo.com/e700229b33f827a7d2a82d39531ca86d.png)
 
 <h3>4. Allekirjoitetaan APK uudelleen, jotta sen voi asentaa</h3>
