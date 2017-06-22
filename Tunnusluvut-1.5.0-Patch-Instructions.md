@@ -17,40 +17,39 @@ Komento: `baksmali.jar disassemble com.nordea.mobiletoken.apk`
 ![replace this](https://i.gyazo.com/271297fb42ac0a76997846d9b6a876e7.png)
 
 Koodilla:
+```txt
+const/4 v0, 0x3
+const/4 v3, 0x0
+const/4 v4, 0x1
 
-`const/4 v0, 0x3`
+new-array v0, v0, [B
 
-`const/4 v3, 0x0`
+move/from16 v1, v4
 
-`const/4 v4, 0x1`
+int-to-byte v1, v1
 
-`new-array v0, v0, [B`
+const/4 v2, 0x0
 
-`move/from16 v1, v4`
+aput-byte v1, v0, v2
 
-`int-to-byte v1, v1`
+move/from16 v1, v3
 
-`const/4 v2, 0x0`
+int-to-byte v1, v1
 
-`aput-byte v1, v0, v2`
+const/4 v2, 0x1
 
-`move/from16 v1, v3`
+aput-byte v1, v0, v2
 
-`int-to-byte v1, v1`
+move/from16 v1, v3
 
-`const/4 v2, 0x1`
+int-to-byte v1, v1
 
-`aput-byte v1, v0, v2`
+const/4 v2, 0x2
 
-`move/from16 v1, v3`
+aput-byte v1, v0, v2
 
-`int-to-byte v1, v1`
-
-`const/4 v2, 0x2`
-
-`aput-byte v1, v0, v2`
-
-`return-object v0`
+return-object v0
+```
 
 <h3>2.1 Korvattu</h3>
 
