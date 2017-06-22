@@ -1,4 +1,4 @@
-# Tunnusluvut Patch Instructions
+# Tunnusluvut lower than Patch Instructions
 <h2>Tarvittavat työkalut</h2>
 Java 7 (JRE 1.7) tai Java 8 (JRE 1.8)<br>
 apktool<br>
