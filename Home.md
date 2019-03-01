@@ -10,3 +10,4 @@ Welcome to the NordeaTunnusluvut_Patched wiki!
 
 [Tunnusluvut 1.5.2 Patch Ohjeet](https://github.com/Razer2015/NordeaTunnusluvut_Patched/wiki/Tunnusluvut-1.5.2-Patch-Instructions)
 
+[Tunnusluvut 1.6.2 Patch Ohjeet](https://github.com/Razer2015/NordeaTunnusluvut_Patched/wiki/Tunnusluvut-1.6.2-Patch-Instructions)
